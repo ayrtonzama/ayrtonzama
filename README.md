@@ -95,7 +95,7 @@ So I picked up Swift and Kotlin and got it done.
 
 The move from Johannesburg to Zurich was a bigger jump than I expected.
 
-I'm still slightly bitter about the winters.
+I love winter in europe because of snowboarding but cannot deal with winter temperatures. 
 
 I cook more than I probably should, hike when the weather pretends to be reasonable, and spend a lot of time reading docs that I will probably need again in six months.
 
